@@ -7,6 +7,10 @@ export class DogService {
     }
 
     public introduce(): string {
-        return 'My name is TOM!';
+        return 'My name is Rex!';
+    }
+
+    public modifyDetail(): string {
+        return "Successfully modified";
     }
 }
